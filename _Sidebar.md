@@ -1,2 +1,2 @@
 Custom
-Link to another wiki
+[2ndREPO](https://github.com/sveneyem/SecondDocPage/wiki)
